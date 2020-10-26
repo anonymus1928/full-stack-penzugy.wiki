@@ -12,6 +12,8 @@ A válasz minen esetben tartalmaz egy ```status``` kulcsot, melynek értéke sik
 
 Amennyiben valamilyen hiba történt, a válaszban kapunk egy ```error``` kulcsot, melynek értéke egy tömb. A tömb elemei hibaüzenetek.
 
+#### Authentikáció
+
 Metódus | Végpont | Funkció | Paraméterek (JSON kulcsok) | Válasz
 ------- | ------- | ------- | -------------------------- | ------
 ```POST```   | ```/api/register```             | Regisztráció                   | name, email, password                                     | ...
@@ -32,5 +34,16 @@ Metódus | Végpont | Funkció | Paraméterek (JSON kulcsok) | Válasz
 ```GET```    | ```/api/shares```               | Összes tárolt termék           | -                                                         | ...
 ```GET```    | ```/api/shares/{symbol}```      | Egy termék lekérése            | -                                                         | ...
 ```PUT```    | ```/api/shares/{symbol}```      | Egy termék frissítése (online) | -                                                         | ...
+
+#### Kategória
+
+Metódus | Végpont | Funkció | Paraméterek (JSON kulcsok) | Válasz
+------- | ------- | ------- | -------------------------- | ------
+
+#### Tranzakció
+
+
+
+
 
 ### 2.2.2 WEB végpontok
