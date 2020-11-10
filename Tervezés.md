@@ -8,7 +8,7 @@
 
 ## 2.2 Adatbázis
 
-![](https://github.com/anonymus1928/full-stack-penzugy/blob/master/man/fullstack_penzugy_v2.png)
+![](https://github.com/anonymus1928/full-stack-penzugy/blob/master/man/fullstack_penzugy_v3.png)
 
 ## 2.3 Könyvtárstruktúra (backend)
 
