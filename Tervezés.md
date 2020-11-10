@@ -1,4 +1,10 @@
-## 2.1 Oldaltérkép
+## 2.1 Fejlesztői környezet
+
+- Backend: Laravel 8 (PHP)
+- Authentikáció: Passport (OAuth2)
+- Adatbázis: SQLite
+- CI: Travis-ci
+- Deploy: Heroku
 
 ## 2.2 Végpontok
 
