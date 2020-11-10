@@ -6,9 +6,33 @@
 - CI: Travis-ci
 - Deploy: Heroku
 
-## 2.2 Végpontok
+## 2.2 Adatbázis
 
-### 2.2.1 API végpontok
+![](https://github.com/anonymus1928/full-stack-penzugy/blob/master/man/fullstack_penzugy_v2.png)
+
+## 2.3 Könyvtárstruktúra (backend)
+
+A backend igazodik az MVC architektúrához. Ez a könyvtárstruktúrán is látható.
+
+- *Model:* ```app/Models/```
+- *Controller:* ```app/Http/Controllers/```
+- *Middleware:* ```app/Http/Middleware/```
+
+----
+
+- *Migration:* ```database/migrations/```
+- *Factory:* ```database/factories/```
+- *Seeder:* ```database/seeders```
+
+----
+
+- *Privát és publikus kulcsok:* ```storage/```
+- *Config:* ```config/```
+- *Teszt esetek:* ```tests/Feature```
+
+## 2.4 Végpontok
+
+### 2.4.1 API végpontok
 
 Minden esetben a kommunikáció JSON formátumban történik. A kérésnek a táblázat utolsó sorában lévő kulcsokat kell tartalmaznia, a ```?```-el jelöltek opcionálisak.
 
@@ -58,7 +82,7 @@ Metódus | Végpont | Funkció | Paraméterek (JSON kulcsok) | Válasz
 ```GET```    | ```/api/investments/{symbol}``` | Egy termék részvényei      | -                           | ...
 ```POST```   | ```/api/investments```          | Új befektetés              | symbol, price, amount, date | ...
 ```PATCH```  | ```/api/investments/{id}```     | Befektetés módosítása      | ?price, ?amount, ?date      | ...
-```DELETE``` | ```/api/investments/{id?}```    | Befektetés törlése         | [TODO: all még kell!]       | ...
+```DELETE``` | ```/api/investments/{id?}```    | Befektetés törlése         |                             | ...
 
 #### Tárolt részvények (termékek)
 
