@@ -23,6 +23,8 @@ A portál használatához felhasználói fiókkal kell rendelkezni.
 
 ## 1.3 Use-Case Model
 
+![](https://github.com/anonymus1928/full-stack-penzugy/blob/master/man/use_case_v1.png)
+
 ## 1.4 Szerepkörök
 
 Nincsenek kitűntetett felhasználók. Alapértelmezetten csak felhasználó van, de ez kiegészül vendéggel (anonymous user). Utóbbi csak regisztrálni tud.
