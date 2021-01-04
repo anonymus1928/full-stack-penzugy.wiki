@@ -25,7 +25,7 @@ A portál használatához felhasználói fiókkal kell rendelkezni.
 
 ## 1.4 Szerepkörök
 
-Nincs kitüntetett felhasználó. Mindenki egyszerű felhasználó.
+Nincsenek kitűntetett felhasználók. Alapértelmezetten csak felhasználó van, de ez kiegészül vendéggel (anonymous user). Utóbbi csak regisztrálni tud.
 
 ## 1.5 Szakterületi fogalomjegyzék
 
