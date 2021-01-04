@@ -1,61 +1,10 @@
-## 2.1 Fejlesztői környezet
-
-- Backend: Laravel 8 (PHP)
-- Authentikáció: Passport (OAuth2)
-- Adatbázis: SQLite
-- CI: Travis-ci
-- Deploy: Heroku és GitHub Pages
-- Frontend: Angular (TypeScript)
-
-## 2.2 Adatbázis
+## 2.1 Adatbázis
 
 ![](https://github.com/anonymus1928/full-stack-penzugy/blob/master/man/fullstack_penzugy_v3.png)
 
-## 2.3.1 Könyvtárstruktúra (backend)
+## 2.2 Végpontok
 
-A backend igazodik az MVC architektúrához. Ez a könyvtárstruktúrán is látható.
-
-- *Model:* ```app/Models/```
-- *Controller:* ```app/Http/Controllers/```
-- *Middleware:* ```app/Http/Middleware/```
-
-----
-
-- *Migration:* ```database/migrations/```
-- *Factory:* ```database/factories/```
-- *Seeder:* ```database/seeders```
-
-----
-
-- *Privát és publikus kulcsok:* ```storage/```
-- *Config:* ```config/```
-- *Teszt esetek:* ```tests/Feature```
-
-## 2.3.2 Könyvtárstruktúra (frontend)
-
-Minden forrásfájl az ```src``` könyvtárban található. Ezen belül a következők szerepelnek:
-
-- *Környezeti változók:* ```enviroment/```
-- *A programkönyvtár:* ```app/```
-
-----
-
-- *Autentikáció:* ```auth/```
-- *Komponenskönyvtárak:*
-  - *Kategória:* ```categories/```
-  - *Befektetések:* ```investments/```
-  - *Menü:* ```menu/```
-  - *Nem található oldal (404):* ```pagenotfound/```
-  - *Részvények:* ```shares/```
-  - *Tranzakciók:* ```transactions/```
-- *Core modul:* ```core/```
-  - *Autorizációt ellenőrző script:* ```guards/```
-  - *Komponens modelek:* ```interfaces/```
-  - *Jelszó validátor (egyedi):* ```validators/```
-
-## 2.4 Végpontok
-
-### 2.4.1 API végpontok
+### 2.2.1 API végpontok
 
 Minden esetben a kommunikáció JSON formátumban történik. A kérésnek a táblázat utolsó sorában lévő kulcsokat kell tartalmaznia, a ```?```-el jelöltek opcionálisak.
 
@@ -116,7 +65,7 @@ Metódus | Végpont | Funkció | Paraméterek (JSON kulcsok) | Válasz
 ```PUT``` | ```/api/shares/{symbol}``` | Egy termék frissítése (online) | - | ...
 
 
-### 2.4.2 WEB végpontok
+### 2.2.2 WEB végpontok
 
 Végpont | Funkció
 ------- | -------
@@ -128,7 +77,7 @@ Végpont | Funkció
 ```/shares/{symbol}``` | A szerveren tárolt részvénykibocsátók között keres, azok szimbóluma alapján.
 ```/404```             | Minden hibás kérés ide irányítódik át.
 
-### 2.4.3 A ```/api/investments``` (POST) api végpont bemutatása
+### 2.2.3 A ```/api/investments``` (POST) api végpont bemutatása
 
 Talán ez a végpont a legérdekesebb. A végpontra küldött POST kéréssel a body-ban küldött adatokkal egy új befektetési részvény rögzítését tudjuk elérni.
 
