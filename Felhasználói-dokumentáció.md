@@ -5,7 +5,7 @@
 3. [Tranzakciók](https://github.com/anonymus1928/full-stack-penzugy/wiki/Felhaszn%C3%A1l%C3%B3i-dokument%C3%A1ci%C3%B3#3-tranzakci%C3%B3k)
 4. [Tranzakciókhoz tartozó kategóriák](https://github.com/anonymus1928/full-stack-penzugy/wiki/Felhaszn%C3%A1l%C3%B3i-dokument%C3%A1ci%C3%B3#4-tranzakci%C3%B3khoz-tartoz%C3%B3-kateg%C3%B3ri%C3%A1k)
 5. [Részvények](https://github.com/anonymus1928/full-stack-penzugy/wiki/Felhaszn%C3%A1l%C3%B3i-dokument%C3%A1ci%C3%B3#5-r%C3%A9szv%C3%A9nyek)
-6. [Részvénykibocsáltók](https://github.com/anonymus1928/full-stack-penzugy/wiki/Felhaszn%C3%A1l%C3%B3i-dokument%C3%A1ci%C3%B3#6-r%C3%A9szv%C3%A9nykibocs%C3%A1lt%C3%B3k)
+6. [Részvénykibocsátók](https://github.com/anonymus1928/full-stack-penzugy/wiki/Felhaszn%C3%A1l%C3%B3i-dokument%C3%A1ci%C3%B3#6-r%C3%A9szv%C3%A9nykibocs%C3%A1t%C3%B3k)
 
 ## 1. Telepítés/beüzemelés
 
@@ -70,13 +70,13 @@ A kategória listában megjelennek a már rögzített kategóriák. Itt lehetős
 
 A részvények listában jelennek meg. A jobb alsó sarokban a ```+``` gombra kattintva felvihető új, míg a lista egyik elemére kattintva a szokott módon törölhető, illetve módosítható.
 
-## 6. Részvénykibocsáltók
+## 6. Részvénykibocsátók
 
 A szerveren tárolt adatok egy táblázatban jelennek meg. A táblázat fejlécére kattintva az adott oszlop szerint sorbarendezhető, a táblázat feletti szűrővel végezhetünk szűréseket a rekordok között.
 
-Amennyiben egy részvényt nem találunk, az lekérhető az oldal tetején levő ```Szibólum``` mezőbe írva. Fontos megjegyezni, hogy sok részvénykibocsáltó (köztük a magyar részvények is) nem elérhetőek.
+Amennyiben egy részvényt nem találunk, az lekérhető az oldal tetején levő ```Szibólum``` mezőbe írva. Fontos megjegyezni, hogy sok részvénykibocsátó (köztük a magyar részvények is) nem elérhetőek.
 
-A táblázat egy sorára kattintva hasznos információkhoz juthatunk az adott részvénykibocsáltóról. A szürke "kapszulák" a következő adatokat tartalmazzák:
+A táblázat egy sorára kattintva hasznos információkhoz juthatunk az adott részvénykibocsátóról. A szürke "kapszulák" a következő adatokat tartalmazzák:
 - Cég mely országban vagy bejegyezve
 - Ipar és szektor
 - Székhely
