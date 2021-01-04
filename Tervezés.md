@@ -81,10 +81,10 @@ Végpont | Funkció
 
 Talán ez a végpont a legérdekesebb. A végpontra küldött POST kéréssel a body-ban küldött adatokkal egy új befektetési részvény rögzítését tudjuk elérni.
 
-A body-nak tartalmaznia kell a következő adatokat: vételi ár (```price```), vételi mennyiség (```amount```), dátum (```date```) és a részvénykibocsáltó szimbólumát (```symbol```).
+A body-nak tartalmaznia kell a következő adatokat: vételi ár (```price```), vételi mennyiség (```amount```), dátum (```date```) és a részvénykibocsátó szimbólumát (```symbol```).
 
 Az adatok mindenek előtt validáción esnek át (mindegyik kötelező, illetve az elsőnek egész, míg a másodiknak egész vagy törtszámnak kell lennie. A dátumnak dátumformátum szükséges.) Sikertelen validáció esetén 422-es kódú hibaüzenettel tér vissza.
 
-Sikeres validáció esetén a szimbólum alapján felkutatja a részvénykibocsáltót. Amennyiben még nincs lokálisan eltárolva, API-n keresztül az AlphaVantage-től lekéri azt. Amennyiben egy napnál régebbi a tárolt verzió frissíti. Két hiba fordulhat elő itt. Amennyiben hibás vagy nem létező (sok részvényt nem ismert, pl.: magyarokat sem sajnos...) a megadott szimbólum 404-es hibával tér vissza. Ha az AlphaVantage API elérte valamelyik limitét (5 kérés percenként, 500 kérés naponta az ingyenes verzió), akkor 429-es hibával tér vissza.
+Sikeres validáció esetén a szimbólum alapján felkutatja a részvénykibocsátót. Amennyiben még nincs lokálisan eltárolva, API-n keresztül az AlphaVantage-től lekéri azt. Amennyiben egy napnál régebbi a tárolt verzió frissíti. Két hiba fordulhat elő itt. Amennyiben hibás vagy nem létező (sok részvényt nem ismert, pl.: magyarokat sem sajnos...) a megadott szimbólum 404-es hibával tér vissza. Ha az AlphaVantage API elérte valamelyik limitét (5 kérés percenként, 500 kérés naponta az ingyenes verzió), akkor 429-es hibával tér vissza.
 
 Amennyiben nincs hiba, elkészíti a rekordot és tárolja azt. 201-es kóddal tér vissza, a válasz ```status```-a OK, emellett a ```investment``` kulcs alatt visszaküldi az újonnan létrehozott rekordot.
