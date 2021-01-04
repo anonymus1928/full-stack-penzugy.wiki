@@ -33,7 +33,7 @@ Nincsenek kitűntetett felhasználók. Alapértelmezetten csak felhasználó van
 
 - **transaction (tranzakció):** Névvel, leírással és dátummal rendelkező bejegyzés, mely pénzmozgást rögzít (utóbbi lehet negatív vagy pozitív).
 - **category (kategória):** Névvel és leírással rendelkező "cimke", tranzakciókhoz adható a könnyebb beazonosíthatóság végett.
-- **investment (befektetés[i részvény]):** Egy részvénykibocsáltótól megvásárolt értékpapír, mely tulajdonjogot testesít meg az adott részvénytársaságban (korlátozott tulajdonosi jogkörrel). Rendelkezik vételi árral, mennyiséggel, dátummal és a részvénykibocsáltó információival.
-- **share (részvény [kibocsáltó]):** Az a részvénytársaság, mely részvényt adott ki. Rendelkezik szimbólummal, névvel, leírással, melyik tőzsdén jegyezték be, mely pénznemben folyik a kereskedelme, mely államhoz tartozik, mely iparban és szektorban tevékenykedik, hol van a székhelye, a főállású dolgozóinak a száma és a piaci kapitalizációjával. Ezek mellett lekérhetőek az utóbbi 30 nap kereskedelmének statisztikai adatai.
-- **symbol (szimbólum):** A részvénykibocsáltó egyedi azonosítója, mely alapján a tőzsdén azonosítható.
-- **piaci kapitalizáció:** A részvénykibocsáltó elméleti teljes piaci értéke. Az összes kiadott részvény szorozva az aktuális árfolyammal.
+- **investment (befektetés[i részvény]):** Egy részvénykibocsátótól megvásárolt értékpapír, mely tulajdonjogot testesít meg az adott részvénytársaságban (korlátozott tulajdonosi jogkörrel). Rendelkezik vételi árral, mennyiséggel, dátummal és a részvénykibocsátó információival.
+- **share (részvény [kibocsátó]):** Az a részvénytársaság, mely részvényt adott ki. Rendelkezik szimbólummal, névvel, leírással, melyik tőzsdén jegyezték be, mely pénznemben folyik a kereskedelme, mely államhoz tartozik, mely iparban és szektorban tevékenykedik, hol van a székhelye, a főállású dolgozóinak a száma és a piaci kapitalizációjával. Ezek mellett lekérhetőek az utóbbi 30 nap kereskedelmének statisztikai adatai.
+- **symbol (szimbólum):** A részvénykibocsátó egyedi azonosítója, mely alapján a tőzsdén azonosítható.
+- **piaci kapitalizáció:** A részvénykibocsátó elméleti teljes piaci értéke. Az összes kiadott részvény szorozva az aktuális árfolyammal.
